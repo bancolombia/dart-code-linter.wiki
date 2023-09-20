@@ -1,4 +1,10 @@
 # Rules
+Rules are grouped by category to help you understand their purpose. Each rule has emojis denoting:
+
+    ⚙️ - this rule is configurable
+    🛠 - some problems reported by this rule can be fixed by editor suggestions
+    ⚠️ - this rule is deprecated and will be removed in the next major release
+
 - always-remove-listener
 - arguments-ordering
 - avoid-banned-imports
