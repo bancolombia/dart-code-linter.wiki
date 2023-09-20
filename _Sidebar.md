@@ -1,6 +1,7 @@
 * [[Configuration]]
   *  [[Rules]]
   *  [[Metrics]]
+  *  [[Anti Patterns]]
   *  [[Presets]]
 
 
