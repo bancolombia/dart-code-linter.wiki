@@ -4,22 +4,19 @@ To configure DCL, add a dart_code_linter entry to `analysis_options.yaml`:
 
 ```analysis_options.yaml
 dart_code_linter:
+dart_code_metrics:
   extends:
     - ... # configures the list of preset configurations
-  formatter:
-    - ... # configures the formatter
-  assists:
-    - ... # configures the list of assists
   metrics:
     - ... # configures the list of reported metrics
   metrics-exclude:
     - ... # configures the list of files that should be ignored by metrics
-  pubspec-rules:
-    - ... # configures the list of rules for pubspec.yaml
   rules:
     - ... # configures the list of rules
   rules-exclude:
     - ... # configures the list of files that should be ignored by rules
+  anti-patterns:
+    - ... # configures the list of anti-patterns
 ```
 
 
