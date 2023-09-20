@@ -69,4 +69,4 @@ dart_code_linter:
 
 ## Defining a custom preset
 
-Any other preset can be passed to the `extends` entry. To create a custom preset create a `yaml` file with the same structure as for regular [DCM configuration]([[Configuration]]).
+Any other preset can be passed to the `extends` entry. To create a custom preset create a `yaml` file with the same structure as for regular [DCL configuration]([Configuration]).
