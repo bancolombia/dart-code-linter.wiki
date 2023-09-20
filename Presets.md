@@ -8,6 +8,9 @@ This project contains a list of predefined presets for DCL:
 ## Suggestions
 - **Recommended:** contains recommended Dart and Flutter rules (with an emphasis on finding errors).
 - **Recommended metrics:** contains recommended configured metrics.
+***
+## Packages
+- **Flame:** contains lint rules for the Flame package.
 
 ## How to use a preset
 
