@@ -1,5 +1,7 @@
-Welcome to the dart-code-linter wiki!
 * [[Configuration]]
+  *  [[Rules]]
+  *  [[Metrics]]
+  *  [[Anti Patterns]]
   *  [[Presets]]
 
 
