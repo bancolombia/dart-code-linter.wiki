@@ -305,6 +305,90 @@ Rules are grouped by category to help you understand their purpose. Each rule ha
 >default: warning
 ⚙️🛠
 ## Flutter
+- always-remove-listener
+
+> Warns when an event listener is added but never removed.
+
+> default: warning
+- avoid-border-all
+
+> Avoid using Border.all constructor.
+
+> default: performance
+🛠
+- avoid-returning-widgets
+
+> Warns when a method or function returns a Widget or subclass of a Widget.
+
+> default: warning
+⚙️
+- avoid-shrink-wrap-in-lists
+
+> Warns when a ListView widget with shrinkWrap parameter is wrapped in a Column, Row or another ListView widget.
+
+> default: performance
+- avoid-unnecessary-setstate
+
+Warns when setState is called inside initState, didUpdateWidget or build methods and when it is called from a sync > method that is called inside those methods.
+
+> default: warning
+- use-setstate-synchronously
+
+> Warns when setState is called past an await point.
+
+> default: warning
+⚙️
+- avoid-expanded-as-spacer
+
+> Avoid using Expanded widget as Spacer.
+
+> default: warning
+🛠
+- avoid-wrapping-in-padding
+
+> Warns when a widget is wrapped in a Padding widget but has a padding settings by itself.
+
+> default: warning
+- check-for-equals-in-render-object-setters
+
+> Warns when a RenderObject setter doesn't have an equality check for the new value.
+
+> default: warning
+- consistent-update-render-object
+
+> Warns when an updateRenderObject method is absent or doesn't update all fields set in createRenderObject.
+
+> default: warning
+- prefer-const-border-radius
+
+> Warns when a non-const border radius is used.
+
+> default: performance
+🛠
+- prefer-correct-edge-insets-constructor
+
+> Prefer correct EdgeInsets constructor.
+
+> default: style
+🛠
+- prefer-extracting-callbacks
+
+> Warns about inline callbacks in a widget tree and suggest to extract them to a widget method.
+
+> default: style
+⚙️
+- prefer-single-widget-per-file
+
+> Warns when a file contains more than a single widget.
+
+> default: style
+⚙️
+- prefer-using-list-view
+
+> Warns when a Column widget with only children parameter is wrapped in a SingleChildScrollView widget.
+
+> default: performance
+
 
 ## Flame
 Lints for [the Flame package](https://pub.dev/packages/flame).
