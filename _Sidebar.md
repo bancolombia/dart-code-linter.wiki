@@ -1,4 +1,6 @@
-*  [[Presets]]
+* [[Configuration]]
+  *  [[Presets]]
+
 
 ***
 * [Getting Started](https://github.com/bancolombia/dart-code-linter/blob/trunk/GETTINGSTARTED.md)
