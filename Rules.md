@@ -333,6 +333,26 @@ Lints for [the Flame package](https://pub.dev/packages/flame).
 
 
 ## Intl
+
+- prefer-intl-name
+
+> Recommends to use ClassName_ClassMemberName pattern for Intl methods name argument.
+
+> default: style
+
+- prefer-provide-intl-description
+
+> Warns when a Intl method invoked without a description.
+
+> default: warning
+- provide-correct-intl-args
+
+> Warns when the Intl.message() invocation has incorrect args.
+
+> default: warning
+
+
+
 - always-remove-listener
 - arguments-ordering
 - avoid-banned-imports
@@ -395,17 +415,14 @@ Lints for [the Flame package](https://pub.dev/packages/flame).
 - prefer-extracting-callbacks
 - prefer-first
 - prefer-immediate-return
-- prefer-intl-name
 - prefer-iterable-of
 - prefer-last
 - prefer-match-file-name
 - prefer-moving-to-variable
 - prefer-on-push-cd-strategy
-- prefer-provide-intl-description
 - prefer-single-widget-per-file
 - prefer-static-class
 - prefer-trailing-comma
 - prefer-using-list-view
-- provide-correct-intl-args
 - tag-name
 - use-setstate-synchronously
