@@ -8,17 +8,6 @@ This project contains a list of predefined presets for DCL:
 ## Suggestions
 - **Recommended:** contains recommended Dart and Flutter rules (with an emphasis on finding errors).
 - **Recommended metrics:** contains recommended configured metrics.
-***
-## By Package
-- **Flame:** contains all lint rules for the Flame package.
-- **Provider:** contains all lint rules for the Provider package.
-- **Bloc:** contains all lint rules for the Bloc package.
-- **Equatable:** contains all lint rules for the Equatable package.
-- **Patrol:** contains all lint rules for the Patrol package.
-- **FakeAsync:** contains all lint rules for the FakeAsync package.
-- **Intl:** contains all lint rules for the Intl package.
-- **Pub:** contains all lint rules for linting the `pubspec.yaml` files.
-
 
 ## How to use a preset
 
