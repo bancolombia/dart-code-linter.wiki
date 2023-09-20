@@ -389,6 +389,10 @@ Warns when setState is called inside initState, didUpdateWidget or build methods
 
 > default: performance
 
+- prefer-define-hero-tag
+
+> When heroTag is not set, the default value is used. Having two or more widgets with the same heroTag will result in an error.
+> default: warning
 
 ## Flame
 Lints for [the Flame package](https://pub.dev/packages/flame).
@@ -434,26 +438,3 @@ Lints for [the Flame package](https://pub.dev/packages/flame).
 > Warns when the Intl.message() invocation has incorrect args.
 
 > default: warning
-
-
-
-- always-remove-listener
-- avoid-border-all
-- avoid-expanded-as-spacer
-- avoid-preserve-whitespace-false
-- avoid-returning-widgets
-- avoid-shrink-wrap-in-lists
-- avoid-substring
-- avoid-unnecessary-setstate
-- avoid-wrapping-in-padding
-- check-for-equals-in-render-object-setters
-- component-annotation-arguments-ordering
-- consistent-update-render-object
-- prefer-const-border-radius
-- prefer-correct-edge-insets-constructor
-- prefer-define-hero-tag
-- prefer-extracting-callbacks
-- prefer-on-push-cd-strategy
-- prefer-single-widget-per-file
-- prefer-using-list-view
-- use-setstate-synchronously
