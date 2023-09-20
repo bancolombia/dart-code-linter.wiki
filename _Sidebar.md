@@ -1,4 +1,6 @@
 * [[Configuration]]
+  *  [[Rules]]
+  *  [[Metrics]]
   *  [[Presets]]
 
 
