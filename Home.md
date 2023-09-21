@@ -1,3 +1,12 @@
+# Welcome to the dart-code-linter wiki!
+# Roadmap
+|Timeline |Status |Release |Main Features|
+|---|---|---|---|
+|Oct 2023 |To Do  |1.x |Improve documentation|
+|Nov 2023 |To Do  |1.x |Auto fix some rules|
+
+
+
 * [[Configuration]]
   *  [[Rules]]
   *  [[Metrics]]
