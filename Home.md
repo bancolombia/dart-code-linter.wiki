@@ -2,6 +2,7 @@
 ## Roadmap
 |Timeline |Status |Release |Main Features|
 |---|---|---|---|
+|Sep 2023 |To Do  |1.x |CI Pipeline|
 |Oct 2023 |To Do  |1.x |Improve documentation|
 |Nov 2023 |To Do  |1.x |Auto fix some rules|
 
