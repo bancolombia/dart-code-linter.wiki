@@ -5,7 +5,7 @@
 |Oct 2023 |To Do  |1.x |Improve documentation|
 |Nov 2023 |To Do  |1.x |Auto fix some rules|
 
-## ages
+## Pages
 
 * [[Configuration]]
   *  [[Rules]]
