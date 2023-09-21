@@ -11,6 +11,7 @@ This project contains a list of predefined presets for DCL:
 ***
 ## Packages
 - **Flame:** contains lint rules for the Flame package.
+- **Intl:** contains lint rules for the Intl package.
 
 ## How to use a preset
 
