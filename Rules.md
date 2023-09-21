@@ -395,7 +395,8 @@ Warns when setState is called inside initState, didUpdateWidget or build methods
 > default: warning
 
 ## Flame
-Lints for [the Flame package](https://pub.dev/packages/flame).
+_Lints for [the Flame package](https://pub.dev/packages/flame)._
+
 - avoid-creating-vector-in-update
 
 > Warns when a Vector2 is created inside a Component's update method.
@@ -421,6 +422,7 @@ Lints for [the Flame package](https://pub.dev/packages/flame).
 
 
 ## Intl
+_Lints for [the Intl package](https://pub.dev/packages/intl)._
 
 - prefer-intl-name
 
