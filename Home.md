@@ -2,8 +2,8 @@
 ## Roadmap
 |Timeline |Status |Release |Main Features|
 |---|---|---|---|
-|Sep 2023 |In Progress  |1.x |CI Pipeline|
-|Oct 2023 |In Progress  |1.x |Improve documentation [DCL Website](https://dcl.apps.bancolombia.com)|
+|Sep 2023 |Completed  |1.x |CI Pipeline|
+|Oct 2023 |Completed  |1.x |Improve documentation [DCL Website](https://dcl.apps.bancolombia.com)|
 |Nov 2023 |To Do  |1.x |Auto fix some rules|
 
 ## Pages
